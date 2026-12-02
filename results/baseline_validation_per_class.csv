@@ -1,0 +1,5 @@
+"action","support","precision","recall","f1"
+"allow",7488,0.654888927759314,1,0.791459676566959
+"deny",1608,0,0,0
+"drop",2327,0,0,0
+"reset-both",11,0,0,0

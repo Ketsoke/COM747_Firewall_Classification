@@ -1,0 +1,5 @@
+"action","distinct_records","original_rows","extra_repeats"
+"allow",7488,7509,21
+"deny",1609,2825,1216
+"drop",2327,2593,266
+"reset-both",11,11,0

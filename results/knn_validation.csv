@@ -1,0 +1,3 @@
+"model","experiment","split","k","accuracy","balanced_accuracy","macro_f1","weighted_f1","reset_both_correct","reset_both_total"
+"KNN","A","validation",3,0.962305404932657,0.756703987347644,0.768463021115274,0.962244823893183,2,11
+"KNN","B","validation",3,0.995976910967291,0.768961546072087,0.776968583617258,0.995748824903434,1,11

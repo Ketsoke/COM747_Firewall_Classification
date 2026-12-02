@@ -1,0 +1,3 @@
+"experiment","model","split","records","accuracy","balanced_accuracy","macro_f1","weighted_f1","reset_both_correct","reset_both_total"
+"A","KNN","test",11435,0.960559685177088,0.708228213826606,0.707756264134102,0.960179882904612,0,11
+"B","Random forest","test",11435,0.99860078705728,0.794366913384937,0.825342260224747,0.998329119403077,2,11

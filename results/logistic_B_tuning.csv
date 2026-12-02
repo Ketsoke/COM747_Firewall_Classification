@@ -1,0 +1,4 @@
+"experiment","decay","converged","macro_f1"
+"B",0.001,TRUE,0.788605700107206
+"B",0.1,TRUE,0.7461730203236
+"B",1,TRUE,0.744956699970962

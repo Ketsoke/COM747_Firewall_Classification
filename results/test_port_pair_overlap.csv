@@ -1,0 +1,3 @@
+"port_pair_group","test_records","percent_of_test","distinct_test_pairs","correct","errors","accuracy"
+"Seen in training",4196,36.6943594228247,3404,4118,78,0.98141086749285
+"Unseen in training",7239,63.3056405771753,6850,6866,373,0.948473546069899

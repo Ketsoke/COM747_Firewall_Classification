@@ -1,0 +1,9 @@
+"port_pair_group","actual","support","correct","recall"
+"Seen in training","allow",3221,3181,0.98758149642968
+"Unseen in training","allow",4267,4089,0.958284509022733
+"Seen in training","deny",514,476,0.926070038910506
+"Unseen in training","deny",1095,911,0.831963470319635
+"Seen in training","drop",461,461,1
+"Unseen in training","drop",1866,1866,1
+"Seen in training","reset-both",0,0,NA
+"Unseen in training","reset-both",11,0,0

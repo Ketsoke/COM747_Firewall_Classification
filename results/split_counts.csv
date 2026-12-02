@@ -1,0 +1,5 @@
+"","train","validation","test"
+"allow",22463,7488,7488
+"deny",4825,1608,1609
+"drop",6981,2327,2327
+"reset-both",32,11,11

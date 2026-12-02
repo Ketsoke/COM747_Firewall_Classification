@@ -1,0 +1,5 @@
+"","allow","deny","drop","reset-both"
+"allow",7486,2,0,0
+"deny",11,1589,8,0
+"drop",0,0,2327,0
+"reset-both",0,10,0,1

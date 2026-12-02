@@ -1,0 +1,2 @@
+"model","split","predicted_action","accuracy","balanced_accuracy","macro_f1","weighted_f1"
+"Majority baseline","validation","allow",0.654888927759314,0.25,0.19786491914174,0.51831817895167

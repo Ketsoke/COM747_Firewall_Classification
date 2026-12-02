@@ -1,0 +1,5 @@
+"predicted_action","records","percent_of_unseen_deny"
+"allow",178,16.26
+"deny",911,83.2
+"drop",4,0.37
+"reset-both",2,0.18

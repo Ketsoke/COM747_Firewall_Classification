@@ -1,0 +1,5 @@
+"action","original","after_deduplication"
+"allow",37640,37439
+"deny",14987,8042
+"drop",12851,11635
+"reset-both",54,54
