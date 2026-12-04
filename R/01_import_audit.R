@@ -1,4 +1,4 @@
-# Reconstructed preparation stage 01. Run from the RStudio project root.
+# Run from the RStudio project root.
 csv_path <- file.path("data", "main dataa.csv")
 raw <- read.csv(csv_path, check.names = FALSE, stringsAsFactors = FALSE)
 ports <- c("Source Port", "Destination Port", "NAT Source Port", "NAT Destination Port")

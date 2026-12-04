@@ -1,0 +1,126 @@
+.
+├── COM747_Firewall_Classification.Rproj
+├── data
+│   ├── firewall_clean.rds
+│   ├── firewall_split.rds
+│   └── main dataa.csv
+├── figures
+│   ├── training_bytes_by_action.png
+│   └── validation_model_comparison.pdf
+├── FileTree.txt
+├── LICENSE
+├── models
+│   ├── forest_A.rds
+│   ├── forest_B.rds
+│   ├── knn_A.rds
+│   ├── knn_B.rds
+│   ├── knn_C_binary.rds
+│   ├── logistic_A.rds
+│   ├── logistic_B.rds
+│   ├── majority_baseline.rds
+│   ├── tree_A.rds
+│   └── tree_B.rds
+├── presentation
+│   ├── AsfaqMohammedB01081260_Slides.pptx
+│   ├── ChaudharyShesramanB01080745_Slides.pptx
+│   ├── ShresthaSagarB01077683_Slides.pptx
+│   ├── ShresthaSubinB01058566_Combined_Final_Presentation (1).pdf
+│   ├── ShresthaSubinB01058566_Combined_Final_Presentation.pdf
+│   ├── ShresthaSubinB01058566_Slides (1).pptx
+│   ├── ShresthaSubinB01058566_Slides_Final.pptx
+│   ├── ShresthaSubinB01058566_Slides.pdf
+│   ├── ShresthaSubinB01058566_Slides.pptx
+│   ├── Subin Shrestha — Member 1 Presentation (COM747).pptx
+│   ├── Subin_Shrestha_Ulster_Template_Presentation.pdf
+│   └── ThapaDipenB01076253_Slides.pptx
+├── R
+│   ├── 01_import_audit.R
+│   ├── 02_clean_deduplicate.R
+│   ├── 03_stratified_split.R
+│   ├── 04_exploratory_analysis.R
+│   ├── 05_feature_engineering.R
+│   ├── 06_majority_baseline.R
+│   ├── 07_multinomial_logistic.R
+│   ├── 08_decision_tree.R
+│   ├── 09_random_forest.R
+│   ├── 10_knn.R
+│   ├── 11_heldout_evaluation.R
+│   ├── 12_binary_classification.R
+│   ├── 13_port_pair_overlap.R
+│   ├── 14_duplicate_sensitivity.R
+│   ├── 15_model_comparison_figure.R
+│   ├── 16_paper_results_table.R
+│   ├── 17_predict_action.R
+│   ├── AsfaqMohammedB01081260_Code_Backup.zip
+│   ├── ChaudharySeshramanB01080745_Code.zip
+│   ├── knn_helpers.R
+│   ├── ShresthaSagarB01077683_Code.zip
+│   ├── ShresthaSubinB01058566_Code.pdf
+│   ├── ShresthaSubinB01058566_Code.zip
+│   └── ThapaDipenB01076253_Code.zip
+├── README.md
+├── report
+│   ├── heldout_results_table.csv
+│   ├── ShresthaSubinB01058566_IEEEPaper.docx
+│   └── ShresthaSubinB01058566_IEEEPaper.pdf
+└── results
+    ├── action_counts.csv
+    ├── baseline_validation_metrics.csv
+    ├── baseline_validation_per_class.csv
+    ├── binary_knn_tuning.csv
+    ├── binary_test_metrics.csv
+    ├── column_audit.csv
+    ├── confusion_matrices
+    │   ├── baseline_validation.csv
+    │   ├── binary_knn_test.csv
+    │   ├── forest_A_validation.csv
+    │   ├── forest_B_validation.csv
+    │   ├── knn_A_validation.csv
+    │   ├── knn_B_validation.csv
+    │   ├── logistic_A_validation.csv
+    │   ├── logistic_B_validation.csv
+    │   ├── selected_A_test.csv
+    │   ├── selected_B_test.csv
+    │   ├── tree_A_validation.csv
+    │   └── tree_B_validation.csv
+    ├── data_audit.csv
+    ├── duplicate_sensitivity.csv
+    ├── feature_dictionary.csv
+    ├── forest_A_per_class.csv
+    ├── forest_A_tuning.csv
+    ├── forest_B_per_class.csv
+    ├── forest_B_tuning.csv
+    ├── forest_validation.csv
+    ├── knn_A_per_class.csv
+    ├── knn_A_tuning.csv
+    ├── knn_B_per_class.csv
+    ├── knn_B_tuning.csv
+    ├── knn_validation.csv
+    ├── logistic_A_per_class.csv
+    ├── logistic_A_tuning.csv
+    ├── logistic_B_per_class.csv
+    ├── logistic_B_tuning.csv
+    ├── logistic_validation.csv
+    ├── PeerAssessment
+    │   └── ShresthaSubinB01058566_Self_and_Peer_Assessment.docx.pdf
+    ├── selected_test_metrics.csv
+    ├── selected_test_per_class.csv
+    ├── selected_test_predictions.csv
+    ├── session_info.txt
+    ├── split_counts.csv
+    ├── test_duplicate_counts.csv
+    ├── test_port_pair_overlap.csv
+    ├── test_port_pair_recall.csv
+    ├── training_class_summary.csv
+    ├── training_mixed_port_pairs.csv
+    ├── training_port_pair_audit.csv
+    ├── training_traffic_summary.csv
+    ├── tree_A_per_class.csv
+    ├── tree_A_tuning.csv
+    ├── tree_B_per_class.csv
+    ├── tree_B_tuning.csv
+    ├── tree_validation.csv
+    ├── unseen_deny_predictions.csv
+    └── validation_feature_comparison.csv
+
+10 directories, 114 files
